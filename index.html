@@ -44,7 +44,7 @@
             box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
         }
 
-        /* Glowing Text & Pulse */
+        /* Glowing Text */
         .text-glow { text-shadow: 0 0 20px rgba(0, 240, 255, 0.45); }
         
         /* Animated Gradient Border Button */
@@ -56,6 +56,20 @@
         .btn-cyber:hover {
             background-position: right center;
             box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+        }
+
+        /* Carousel Slide Transition */
+        .carousel-item {
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+        .carousel-item.active {
+            opacity: 1;
+            position: relative;
+            pointer-events: auto;
         }
 
         /* Custom Scrollbar */
@@ -80,6 +94,7 @@
             <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
                 <a href="#tentang" class="hover:text-cyan-400 transition">Profil</a>
                 <a href="#keahlian" class="hover:text-cyan-400 transition">Keahlian</a>
+                <a href="#galeri" class="hover:text-cyan-400 transition">Aktivitas</a>
                 <a href="#sertifikasi" class="hover:text-cyan-400 transition">Sertifikasi</a>
                 <a href="#proyek" class="hover:text-cyan-400 transition">Arsitektur Lab</a>
                 <a href="#pengalaman" class="hover:text-cyan-400 transition">Pengalaman</a>
@@ -118,8 +133,8 @@
 
                 <!-- Action Buttons -->
                 <div class="flex flex-wrap gap-4 pt-3">
-                    <a href="#proyek" class="btn-cyber px-6 py-3.5 text-slate-950 font-extrabold rounded-xl flex items-center gap-2.5 shadow-lg">
-                        <i class="fa-solid fa-cube"></i> Eksplorasi Lab 3D
+                    <a href="#galeri" class="btn-cyber px-6 py-3.5 text-slate-950 font-extrabold rounded-xl flex items-center gap-2.5 shadow-lg">
+                        <i class="fa-solid fa-camera"></i> Dokumentasi Lapangan
                     </a>
                     <a href="https://www.linkedin.com/in/reza-putra-sitanggang-s-kom-bb32861a6" target="_blank" class="px-5 py-3.5 bg-slate-900/90 hover:bg-[#0a66c2] text-white font-semibold rounded-xl border border-slate-700 hover:border-[#0a66c2] transition flex items-center gap-2">
                         <i class="fa-brands fa-linkedin text-lg"></i> LinkedIn
@@ -146,10 +161,30 @@
                 </div>
             </div>
 
-            <!-- Right Interactive 3D CLI Console -->
-            <div class="lg:col-span-5" data-aos="fade-left" data-aos-duration="900">
-                <div class="neo-card rounded-2xl overflow-hidden border border-cyan-500/30 shadow-[0_0_50px_rgba(0,240,255,0.12)]" data-tilt data-tilt-max="6" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.15">
-                    <!-- Terminal Header -->
+            <!-- Right Column: Profile Photo Card + Interactive CLI -->
+            <div class="lg:col-span-5 space-y-6" data-aos="fade-left" data-aos-duration="900">
+                
+                <!-- 3D Profile Photo Card -->
+                <div class="neo-card p-5 rounded-2xl border border-cyan-500/30 flex items-center gap-5" data-tilt data-tilt-max="6" data-tilt-glare data-tilt-max-glare="0.15">
+                    <div class="relative shrink-0">
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden border-2 border-cyan-400 shadow-[0_0_20px_rgba(0,240,255,0.3)] bg-slate-800">
+                            <img src="content_634eb7_revised.jpg" alt="Reza Putra Sitanggang" class="w-full h-full object-cover object-top">
+                        </div>
+                        <span class="absolute -bottom-1.5 -right-1.5 px-2 py-0.5 text-[10px] font-mono font-bold bg-emerald-500 text-slate-950 rounded-md shadow">
+                            VERIFIED
+                        </span>
+                    </div>
+                    <div class="space-y-1.5">
+                        <h3 class="text-lg font-bold text-white">Reza Putra Sitanggang</h3>
+                        <p class="text-xs font-mono text-cyan-400">S.Kom • MTCNA • MTCRE</p>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Network Engineer & IT Infrastructure Support. Spesialis MikroTik RouterOS, Cisco IOS & Linux.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive 3D CLI Console -->
+                <div class="neo-card rounded-2xl overflow-hidden border border-cyan-500/30 shadow-[0_0_50px_rgba(0,240,255,0.12)]" data-tilt data-tilt-max="5">
                     <div class="bg-slate-900/95 px-4 py-3 flex items-center justify-between border-b border-slate-800">
                         <div class="flex items-center gap-2">
                             <span class="w-3 h-3 rounded-full bg-rose-500"></span>
@@ -160,18 +195,14 @@
                         <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-mono">ONLINE</span>
                     </div>
 
-                    <!-- Terminal Output -->
-                    <div id="cli-output" class="p-5 font-mono text-xs sm:text-sm space-y-2.5 text-slate-300 h-72 overflow-y-auto bg-[#070b14]/90">
+                    <div id="cli-output" class="p-4 font-mono text-xs space-y-2 text-slate-300 h-48 overflow-y-auto bg-[#070b14]/90">
                         <p class="text-slate-500"># Klik tombol perintah di bawah untuk simulasi CLI:</p>
                         <p><span class="text-emerald-400">[reza@core-router] &gt;</span> /system identity print</p>
                         <p class="text-cyan-300 pl-3">name: "Reza-Putra-Sitanggang-NetEng"</p>
                         <p><span class="text-emerald-400">[reza@core-router] &gt;</span> /routing ospf neighbor print</p>
                         <p class="text-slate-300 pl-3">0 instance=default router-id=10.20.30.2 state="Full"</p>
-                        <p><span class="text-emerald-400">[reza@core-router] &gt;</span> /interface gre print</p>
-                        <p class="text-amber-300 pl-3">0 R name="Tunnel0-SiteA-SiteB" mtu=1476</p>
                     </div>
 
-                    <!-- Interactive CLI Command Buttons -->
                     <div class="p-3 bg-slate-900 border-t border-slate-800 flex flex-wrap gap-2">
                         <button onclick="runCli('certs')" class="px-2.5 py-1 text-xs font-mono bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 text-cyan-300 rounded transition">show certs</button>
                         <button onclick="runCli('bgp')" class="px-2.5 py-1 text-xs font-mono bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 text-cyan-300 rounded transition">show ip route</button>
@@ -179,8 +210,8 @@
                         <button onclick="runCli('clear')" class="px-2.5 py-1 text-xs font-mono bg-slate-800 hover:bg-rose-500 hover:text-white text-slate-400 rounded transition ml-auto">clear</button>
                     </div>
                 </div>
-            </div>
 
+            </div>
         </div>
     </section>
 
@@ -240,6 +271,116 @@
                     <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
                         <div class="bg-purple-400 h-full w-[85%]"></div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Auto-Slide Gallery Section -->
+    <section id="galeri" class="relative z-10 py-20 px-6 bg-[#070c1a]/80 border-t border-slate-800/80">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+                <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest">// FIELD OPERATIONS & ACTIVITIES</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Dokumentasi Aktivitas Lapangan</h2>
+                <p class="text-slate-400 text-sm mt-3">Bukti nyata keterlibatan dalam instalasi infrastruktur jaringan, pelatihan kejuruan, dan operasional IT event.</p>
+            </div>
+
+            <!-- Slider Container -->
+            <div class="relative max-w-4xl mx-auto neo-card rounded-3xl overflow-hidden shadow-[0_0_50px_rgba(0,240,255,0.1)] border border-cyan-500/25" data-aos="zoom-in" data-aos-duration="800">
+                
+                <!-- Slides wrapper -->
+                <div class="relative h-[300px] sm:h-[480px] w-full overflow-hidden">
+                    
+                    <!-- Slide 1: SMK Darussalam Class -->
+                    <div class="carousel-item active w-full h-full">
+                        <img src="9de3a88e9d20.jpg" alt="Mengajar Jaringan SMK Darussalam" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-cyan-500 text-slate-950 font-bold rounded-md">TRAINING & EDUCATION</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">Freelance Trainer Jaringan di SMK Darussalam</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Penyusunan modul dan pembimbingan praktikum Cisco Packet Tracer & MikroTik RouterOS.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: SMK Darussalam Hands-On -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="id-63f4-4-image.jpg" alt="Bimbingan Praktikum Siswa SMK" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-cyan-500 text-slate-950 font-bold rounded-md">PRACTICAL GUIDANCE</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">Bimbingan Troubleshooting Jaringan Siswa</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Pendampingan langsung konfigurasi IP, Routing dasar, dan troubleshooting perangkat RouterBOARD.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Event Broadcast IT Support -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="3437935763231782349.jpg" alt="NOC Event Broadcast IT Support" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-blue-500 text-white font-bold rounded-md">EVENT IT OPERATIONS</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">NOC & Live Broadcast IT Support</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">PT. Basic Entertainment • Monitoring ketersediaan bandwidth, failover link, dan streaming multi-kamera.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Live Network Tuning -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="attachment_94bc3a_5.jpg" alt="Live Network Configuration" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-emerald-500 text-slate-950 font-bold rounded-md">INFRASTRUCTURE TROUBLESHOOTING</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">Live Monitoring & Link Quality Assurance</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Tangerang, Banten • Manajemen bandwidth, pengujian jitter, dan optimasi jalur VPN/Stream.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5: ASEAN Committee Event -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="6xjpgx11a35d.jpg" alt="ASEAN Disaster Management Meeting" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-purple-500 text-white font-bold rounded-md">INTERNATIONAL FORUM IT</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">ASEAN Committee on Disaster Management</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Keterlibatan IT infrastruktur pendukung dalam forum resmi delegasi ASEAN.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6: Team Lab Troubleshooting -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="4uBa1gTOmWySjooV.jpg" alt="Team Network Lab Troubleshooting" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-cyan-500 text-slate-950 font-bold rounded-md">LAB COLLABORATION</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">Network Lab & Team Troubleshooting</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Simulasi topologi multi-router dan pengujian konfigurasi dynamic routing bersama tim teknis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 7: MikroTik Training Gathering -->
+                    <div class="carousel-item w-full h-full">
+                        <img src="jDf-itumFZgQOOIO.jpg" alt="MikroTik Training Gathering" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 space-y-1 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent">
+                            <span class="px-2.5 py-1 text-[10px] font-mono bg-blue-500 text-white font-bold rounded-md">COMMUNITY & TRAINING</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-white">MikroTik Training & Technical Gathering</h3>
+                            <p class="text-xs sm:text-sm text-cyan-300 font-mono">Kolaborasi dan peningkatan kompetensi bersama praktisi jaringan & instruktur bersertifikasi.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Arrow Navigation Controls -->
+                <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#050811]/70 border border-cyan-500/30 hover:border-cyan-400 text-white flex items-center justify-center transition hover:bg-cyan-500 hover:text-slate-950 z-20">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#050811]/70 border border-cyan-500/30 hover:border-cyan-400 text-white flex items-center justify-center transition hover:bg-cyan-500 hover:text-slate-950 z-20">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Indicator dots -->
+                <div class="absolute bottom-24 sm:bottom-28 left-1/2 -translate-x-1/2 flex gap-2 z-20" id="dots-container">
+                    <!-- Dots will be generated dynamically by JS -->
                 </div>
             </div>
         </div>
@@ -566,7 +707,55 @@
             });
         }
 
-        // 5. 3D Interactive Network Nodes & Data Packet Canvas
+        // 5. Auto-Slide Carousel Logic
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-item');
+        const dotsContainer = document.getElementById('dots-container');
+
+        // Generate indicators
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-300 ${idx === 0 ? 'bg-cyan-400 w-6' : 'bg-slate-600 hover:bg-slate-400'}`;
+            dot.onclick = () => goToSlide(idx);
+            dotsContainer.appendChild(dot);
+        });
+
+        function updateSlides() {
+            slides.forEach((slide, idx) => {
+                slide.classList.toggle('active', idx === currentSlide);
+            });
+            const dots = dotsContainer.querySelectorAll('button');
+            dots.forEach((dot, idx) => {
+                dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-300 ${idx === currentSlide ? 'bg-cyan-400 w-6' : 'bg-slate-600 hover:bg-slate-400'}`;
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlides();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            updateSlides();
+        }
+
+        function goToSlide(idx) {
+            currentSlide = idx;
+            updateSlides();
+        }
+
+        // Auto slide interval (setiap 4.5 detik)
+        let slideInterval = setInterval(nextSlide, 4500);
+
+        // Reset interval on manual click
+        document.querySelector('#galeri').addEventListener('mouseenter', () => clearInterval(slideInterval));
+        document.querySelector('#galeri').addEventListener('mouseleave', () => {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 4500);
+        });
+
+        // 6. 3D Interactive Network Nodes & Data Packet Canvas
         const canvas = document.getElementById('network-canvas');
         const ctx = canvas.getContext('2d');
         let width, height, nodes = [];
