@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reza Putra Sitanggang, S.Kom | Network Engineer & IT Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { background-color: #0b1120; color: #e2e8f0; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        .glass-card { background: rgba(30, 41, 59, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(56, 189, 248, 0.15); }
+        .glass-card:hover { border-color: rgba(56, 189, 248, 0.45); transform: translateY(-3px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-[#0b1120]/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider text-sky-400">REZA<span class="text-white">.NET</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#tentang" class="hover:text-sky-400 transition">Tentang</a>
+                <a href="#sertifikasi" class="hover:text-sky-400 transition">Sertifikasi</a>
+                <a href="#proyek" class="hover:text-sky-400 transition">Proyek Lab</a>
+                <a href="#pengalaman" class="hover:text-sky-400 transition">Pengalaman</a>
+                <a href="#kontak" class="hover:text-sky-400 transition">Kontak</a>
+            </div>
+            <a href="https://wa.me/6285772392632" target="_blank" class="px-4 py-2 text-sm font-semibold bg-emerald-500 hover:bg-emerald-600 text-slate-950 rounded-lg transition flex items-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-base"></i> Hire Me
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="tentang" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+            <div class="md:w-3/5 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-semibold tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    AVAILABLE FOR NETWORK ENGINEER & IT SUPPORT ROLES
+                </div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">
+                    Reza Putra Sitanggang, <span class="text-sky-400">S.Kom</span>
+                </h1>
+                <h2 class="text-xl md:text-2xl font-medium text-slate-300">
+                    Network Engineer & IT Infrastructure Support
+                </h2>
+                <p class="text-slate-400 leading-relaxed text-base">
+                    Lulusan S1 Teknik Informatika (Cumlaude, IPK 3.66) yang berfokus pada perancangan, konfigurasi, dan pemeliharaan infrastruktur jaringan skala enterprise. Berpengalaman mengelola routing dinamis (OSPF, BGP, EIGRP), keamanan jaringan (Firewall, ACL, VPN), virtualisasi jaringan, serta dukungan infrastruktur IT lapangan.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="#proyek" class="px-5 py-3 bg-sky-500 hover:bg-sky-600 text-slate-950 font-bold rounded-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-diagram-project"></i> Proyek Jaringan
+                    </a>
+                    <a href="https://www.linkedin.com/in/reza-putra-sitanggang-s-kom-bb32861a6" target="_blank" class="px-5 py-3 bg-[#0a66c2] hover:bg-[#004182] text-white font-semibold rounded-lg transition flex items-center gap-2">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="px-5 py-3 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg border border-slate-700 transition flex items-center gap-2">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <!-- Terminal Card -->
+            <div class="md:w-2/5 w-full">
+                <div class="rounded-xl overflow-hidden bg-slate-900 border border-slate-700 shadow-2xl">
+                    <div class="bg-slate-800 px-4 py-2.5 flex items-center gap-2 border-b border-slate-700">
+                        <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                        <span class="ml-2 text-xs text-slate-400 font-mono">reza@router-core:~#</span>
+                    </div>
+                    <div class="p-5 font-mono text-xs md:text-sm space-y-2.5 text-slate-300">
+                        <p><span class="text-emerald-400">$</span> whoami</p>
+                        <p class="text-sky-300 pl-3">Reza Putra Sitanggang (Indonesia)</p>
+                        <p><span class="text-emerald-400">$</span> show certifications</p>
+                        <p class="text-slate-300 pl-3">✔ MikroTik MTCRE (2611RE0631)</p>
+                        <p class="text-slate-300 pl-3">✔ MikroTik MTCNA (2611NA0622)</p>
+                        <p><span class="text-emerald-400">$</span> show core-skills</p>
+                        <p class="text-amber-300 pl-3">[Routing] OSPF, BGP, EIGRP, Static, GRE</p>
+                        <p class="text-amber-300 pl-3">[Switching] VLAN, Trunking, EtherChannel</p>
+                        <p class="text-amber-300 pl-3">[Security] Firewall, NAT, Mangle, ACL, VPN</p>
+                        <p class="text-amber-300 pl-3">[Monitoring] Zabbix, The Dude, Wireshark</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sertifikasi & Pendidikan -->
+    <section id="sertifikasi" class="py-16 px-6 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <i class="fa-solid fa-certificate text-sky-400"></i> Sertifikasi & Pendidikan
+            </h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-sky-400 text-2xl mb-3"><i class="fa-solid fa-network-wired"></i></div>
+                    <h4 class="font-bold text-lg text-white">MikroTik Certified Routing Engineer (MTCRE)</h4>
+                    <p class="text-sm text-slate-400 mt-1">MikroTik • Tahun 2026</p>
+                    <p class="text-xs font-mono text-sky-300 mt-3 bg-sky-950/60 inline-block px-2.5 py-1 rounded">ID: 2611RE0631</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-sky-400 text-2xl mb-3"><i class="fa-solid fa-server"></i></div>
+                    <h4 class="font-bold text-lg text-white">MikroTik Certified Network Associate (MTCNA)</h4>
+                    <p class="text-sm text-slate-400 mt-1">MikroTik • Tahun 2026</p>
+                    <p class="text-xs font-mono text-sky-300 mt-3 bg-sky-950/60 inline-block px-2.5 py-1 rounded">ID: 2611NA0622</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-emerald-400 text-2xl mb-3"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h4 class="font-bold text-lg text-white">S1 Teknik Informatika (S.Kom)</h4>
+                    <p class="text-sm text-slate-400 mt-1">Universitas Hang Tuah Pekanbaru</p>
+                    <p class="text-xs font-mono text-emerald-300 mt-3 bg-emerald-950/60 inline-block px-2.5 py-1 rounded">Cumlaude • IPK 3.66 / 4.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek Lab & Portofolio -->
+    <section id="proyek" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+                <div>
+                    <h3 class="text-2xl font-bold text-white flex items-center gap-3">
+                        <i class="fa-solid fa-folder-open text-sky-400"></i> Proyek & Dokumentasi Lab Jaringan
+                    </h3>
+                    <p class="text-slate-400 text-sm mt-2">Implementasi topologi jaringan, konfigurasi routing, keamanan, dan IoT yang terdokumentasi di GitHub.</p>
+                </div>
+                <a href="https://github.com/rezaputrasitanggang16-stack?tab=repositories" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium mt-4 md:mt-0">
+                    Lihat Semua Repositori <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Project 1 -->
+                <div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-sky-500/20 text-sky-300">Cisco Packet Tracer</span>
+                            <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="text-slate-400 hover:text-white"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Enterprise Multi-Site Network & Security Topology</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            Perancangan jaringan antar-cabang (Site A & Site B) dengan segmentasi VLAN 10–110, Layer 3 EtherChannel, interkoneksi GRE Tunnel, routing dinamis EIGRP AS 10, NAT, serta penerapan Standard & Extended ACL untuk pembatasan akses antar-divisi dan internet.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">EIGRP</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">GRE Tunnel</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">EtherChannel</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">Extended ACL</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300">Enterprise & IoT Lab</span>
+                            <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="text-slate-400 hover:text-white"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Hospital Network Architecture & IoT Integration</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            Simulasi infrastruktur jaringan rumah sakit terintegrasi dengan perangkat IoT monitoring dan akses nirkabel. Mencakup konfigurasi multi-routing (RIPv2, OSPF, EIGRP), manajemen VLAN departemen, SSH administratif, dan isolasi trafik sensitif.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">OSPF</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">VLAN</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">IoT Smart Devices</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">SSH Security</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-amber-500/20 text-amber-300">MikroTik RouterOS</span>
+                            <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="text-slate-400 hover:text-white"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Bandwidth Management, VPN & Network Monitoring</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            Implementasi manajemen bandwidth presisi menggunakan Queue Tree & Simple Queue (PCQ/Burst), Mangle packet marking, tunneling PPTP/L2TP untuk koneksi remote site, serta pemantauan kesehatan perangkat jaringan secara real-time menggunakan The Dude dan Zabbix.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">RouterOS</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">Queue Tree</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">PPTP/L2TP</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">Zabbix & The Dude</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-3">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-500/20 text-purple-300">IoT Hardware & Connectivity</span>
+                            <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="text-slate-400 hover:text-white"><i class="fa-brands fa-github text-xl"></i></a>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Monitoring Level Air Berbasis IoT Real-Time</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            Sistem deteksi dini penanggulangan bencana banjir di Kota Pekanbaru dengan mengintegrasikan sensor ketinggian air, mikrokontroler, dan transmisi data berbasis internet secara real-time untuk pemantauan jarak jauh.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">IoT Sensor</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">Microcontroller</span>
+                        <span class="text-xs font-mono text-slate-300 bg-slate-800 px-2 py-1 rounded">Real-Time Telemetry</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section id="pengalaman" class="py-16 px-6 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <i class="fa-solid fa-briefcase text-sky-400"></i> Pengalaman Kerja & Mengajar
+            </h3>
+            <div class="space-y-6">
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                        <h4 class="text-lg font-bold text-white">Freelance IT Support (Event & Infrastruktur)</h4>
+                        <span class="text-xs font-semibold text-sky-400">Indonesia • Proyek Event</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-400 text-sm space-y-1.5 mt-3">
+                        <li>Melakukan instalasi dan konfigurasi jaringan internet utama serta jalur cadangan (failover/backup) untuk menjamin konektivitas tanpa henti selama acara berlangsung.</li>
+                        <li>Menangani deployment perangkat komputer, proyektor, sistem audio, serta pemeliharaan perangkat keras preventif.</li>
+                        <li>Melakukan troubleshooting cepat di lapangan terhadap gangguan konektivitas jaringan maupun perangkat klien secara real-time.</li>
+                    </ul>
+                </div>
+
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                        <h4 class="text-lg font-bold text-white">Freelance Trainer Basic MikroTik</h4>
+                        <span class="text-xs font-semibold text-sky-400">SMK Darussalam</span>
+                    </div>
+                    <ul class="list-disc list-inside text-slate-400 text-sm space-y-1.5 mt-3">
+                        <li>Menyusun silabus pelatihan dan modul praktikum jaringan komputer berbasis MikroTik RouterOS untuk siswa kejuruan.</li>
+                        <li>Membimbing praktik langsung konfigurasi dasar RouterOS, IP Addressing, DHCP Server, NAT, dasar Firewall, dan teknik troubleshooting jaringan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <h3 class="text-3xl font-bold text-white">Mari Terhubung</h3>
+            <p class="text-slate-400 max-w-xl mx-auto">
+                Terbuka untuk peluang kerja penuh waktu (Full-Time) maupun proyek di bidang Network Engineering, NOC, dan IT Infrastructure Support.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="https://wa.me/6285772392632" target="_blank" class="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold rounded-lg transition flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> +62 857-7239-2632
+                </a>
+                <a href="https://www.linkedin.com/in/reza-putra-sitanggang-s-kom-bb32861a6" target="_blank" class="px-6 py-3 bg-[#0a66c2] hover:bg-[#004182] text-white font-semibold rounded-lg transition flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin text-lg"></i> LinkedIn
+                </a>
+                <a href="mailto:rezaputrasitanggang16@gmail.com" class="px-6 py-3 bg-sky-500 hover:bg-sky-600 text-slate-950 font-bold rounded-lg transition flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i> rezaputrasitanggang16@gmail.com
+                </a>
+                <a href="https://github.com/rezaputrasitanggang16-stack" target="_blank" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg border border-slate-700 transition flex items-center gap-2">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+            </div>
+            <p class="text-xs text-slate-500 pt-10">
+                © 2026 Reza Putra Sitanggang, S.Kom • Indonesia
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
